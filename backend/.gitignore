@@ -1,0 +1,18 @@
+# Ignore the virtual environment by default
+*
+
+# Keep backend source and dependencies visible to Git
+!.gitignore
+!requirements.txt
+!.env.example
+!app/
+!app/**
+!README.md
+!tests/
+!tests/**
+
+# Keep local secrets and session databases ignored
+.env
+*.db
+__pycache__/
+*.py[cod]

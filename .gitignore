@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Root virtual environments
+/venv/
+/.venv/
+
+# Local secrets and SQLite database
+**/.env
+backend/*.db
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
